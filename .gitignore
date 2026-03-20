@@ -1,0 +1,10 @@
+node_modules/
+.env
+data/reviews/*.json
+test/
+error.txt
+output.json
+check_exports.js
+check_exports_v2.js
+test_gplay.js
+test_gplay_v2.js

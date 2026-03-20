@@ -1,0 +1,27 @@
+{
+  "name": "app-review-insights-analyser",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/navinsingh07/App-Review-Insights-Analyser.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/navinsingh07/App-Review-Insights-Analyser/issues"
+  },
+  "homepage": "https://github.com/navinsingh07/App-Review-Insights-Analyser#readme",
+  "dependencies": {
+    "axios": "^1.13.6",
+    "cheerio": "^1.2.0",
+    "dotenv": "^17.3.1",
+    "google-play-scraper": "^10.1.2"
+  }
+}
